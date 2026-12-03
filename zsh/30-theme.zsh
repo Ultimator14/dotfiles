@@ -233,7 +233,7 @@ local ICON_CROSS='✖'
 
   # Color directories by hostname for users (!!CHANGED!! (customized))
   case $(hostname) in
-	builder | kodi | pi* | api21 )
+	builder | kodi | pi* | api21 | tupi )
   		# set green prompt
   		POWERLEVEL9K_DIR_BACKGROUND=35
   		;;
